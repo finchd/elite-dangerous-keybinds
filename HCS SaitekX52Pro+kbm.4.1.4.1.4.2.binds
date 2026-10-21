@@ -374,7 +374,7 @@
 		</Secondary>
 	</SelectHighestThreat>
 	<CycleNextHostileTarget>
-		<Primary Device="SaitekX52Pro" Key="Joy_20" />
+		<Primary Device="{NoDevice}" Key="" />
 		<Secondary Device="Keyboard" Key="Key_H">
 			<Modifier Device="Keyboard" Key="Key_LeftAlt" />
 			<Modifier Device="Keyboard" Key="Key_RightShift" />
@@ -423,14 +423,14 @@
 		</Secondary>
 	</WingNavLock>
 	<CycleNextSubsystem>
-		<Primary Device="SaitekX52Pro" Key="Joy_22" />
+		<Primary Device="{NoDevice}" Key="" />
 		<Secondary Device="Keyboard" Key="Key_J">
 			<Modifier Device="Keyboard" Key="Key_LeftAlt" />
 			<Modifier Device="Keyboard" Key="Key_RightAlt" />
 		</Secondary>
 	</CycleNextSubsystem>
 	<CyclePreviousSubsystem>
-		<Primary Device="Keyboard" Key="Key_A" />
+		<Primary Device="SaitekX52Pro" Key="Joy_22" />
 		<Secondary Device="Keyboard" Key="Key_K">
 			<Modifier Device="Keyboard" Key="Key_LeftAlt" />
 			<Modifier Device="Keyboard" Key="Key_RightControl" />
@@ -519,31 +519,19 @@
 	</RadarDecreaseRange>
 	<IncreaseEnginesPower>
 		<Primary Device="SaitekX52Pro" Key="Joy_POV1Up" />
-		<Secondary Device="Keyboard" Key="Key_O">
-			<Modifier Device="Keyboard" Key="Key_LeftAlt" />
-			<Modifier Device="Keyboard" Key="Key_RightControl" />
-		</Secondary>
+		<Secondary Device="Keyboard" Key="Key_UpArrow" />
 	</IncreaseEnginesPower>
 	<IncreaseWeaponsPower>
 		<Primary Device="SaitekX52Pro" Key="Joy_POV1Right" />
-		<Secondary Device="Keyboard" Key="Key_O">
-			<Modifier Device="Keyboard" Key="Key_LeftAlt" />
-			<Modifier Device="Keyboard" Key="Key_RightShift" />
-		</Secondary>
+		<Secondary Device="Keyboard" Key="Key_RightArrow" />
 	</IncreaseWeaponsPower>
 	<IncreaseSystemsPower>
 		<Primary Device="SaitekX52Pro" Key="Joy_POV1Left" />
-		<Secondary Device="Keyboard" Key="Key_O">
-			<Modifier Device="Keyboard" Key="Key_LeftAlt" />
-			<Modifier Device="Keyboard" Key="Key_RightAlt" />
-		</Secondary>
+		<Secondary Device="Keyboard" Key="Key_LeftArrow" />
 	</IncreaseSystemsPower>
 	<ResetPowerDistribution>
 		<Primary Device="SaitekX52Pro" Key="Joy_POV1Down" />
-		<Secondary Device="Keyboard" Key="Key_P">
-			<Modifier Device="Keyboard" Key="Key_LeftAlt" />
-			<Modifier Device="Keyboard" Key="Key_RightControl" />
-		</Secondary>
+		<Secondary Device="Keyboard" Key="Key_DownArrow" />
 	</ResetPowerDistribution>
 	<HMDReset>
 		<Primary Device="{NoDevice}" Key="" />
@@ -952,11 +940,11 @@
 		<Deadzone Value="0.00000000" />
 	</BuggyPitchAxis>
 	<BuggyPitchUpButton>
-		<Primary Device="Keyboard" Key="Key_UpArrow" />
+		<Primary Device="Keyboard" Key="Key_R" />
 		<Secondary Device="{NoDevice}" Key="" />
 	</BuggyPitchUpButton>
 	<BuggyPitchDownButton>
-		<Primary Device="Keyboard" Key="Key_DownArrow" />
+		<Primary Device="Keyboard" Key="Key_F" />
 		<Secondary Device="{NoDevice}" Key="" />
 	</BuggyPitchDownButton>
 	<VerticalThrustersButton>
@@ -1062,31 +1050,19 @@
 	</DecreaseSpeedButtonPartial>
 	<IncreaseEnginesPower_Buggy>
 		<Primary Device="SaitekX52Pro" Key="Joy_POV1Up" />
-		<Secondary Device="Keyboard" Key="Key_O">
-			<Modifier Device="Keyboard" Key="Key_LeftAlt" />
-			<Modifier Device="Keyboard" Key="Key_RightControl" />
-		</Secondary>
+		<Secondary Device="Keyboard" Key="Key_UpArrow" />
 	</IncreaseEnginesPower_Buggy>
 	<IncreaseWeaponsPower_Buggy>
 		<Primary Device="SaitekX52Pro" Key="Joy_POV1Right" />
-		<Secondary Device="Keyboard" Key="Key_Numpad_0">
-			<Modifier Device="Keyboard" Key="Key_LeftAlt" />
-			<Modifier Device="Keyboard" Key="Key_RightAlt" />
-		</Secondary>
+		<Secondary Device="Keyboard" Key="Key_RightArrow" />
 	</IncreaseWeaponsPower_Buggy>
 	<IncreaseSystemsPower_Buggy>
 		<Primary Device="SaitekX52Pro" Key="Joy_POV1Left" />
-		<Secondary Device="Keyboard" Key="Key_Numpad_1">
-			<Modifier Device="Keyboard" Key="Key_LeftAlt" />
-			<Modifier Device="Keyboard" Key="Key_RightControl" />
-		</Secondary>
+		<Secondary Device="Keyboard" Key="Key_LeftArrow" />
 	</IncreaseSystemsPower_Buggy>
 	<ResetPowerDistribution_Buggy>
 		<Primary Device="SaitekX52Pro" Key="Joy_POV1Down" />
-		<Secondary Device="Keyboard" Key="Key_Numpad_1">
-			<Modifier Device="Keyboard" Key="Key_LeftAlt" />
-			<Modifier Device="Keyboard" Key="Key_RightShift" />
-		</Secondary>
+		<Secondary Device="Keyboard" Key="Key_DownArrow" />
 	</ResetPowerDistribution_Buggy>
 	<ToggleCargoScoop_Buggy>
 		<Primary Device="SaitekX52Pro" Key="Joy_12" />
@@ -1176,7 +1152,9 @@
 		<ToggleOn Value="1" />
 	</HeadLookToggle_Buggy>
 	<MultiCrewToggleMode>
-		<Primary Device="{NoDevice}" Key="" />
+		<Primary Device="Keyboard" Key="Key_M">
+			<Modifier Device="Keyboard" Key="Key_RightAlt" />
+		</Primary>
 		<Secondary Device="{NoDevice}" Key="" />
 	</MultiCrewToggleMode>
 	<MultiCrewPrimaryFire>
@@ -1279,27 +1257,24 @@
 		<Secondary Device="{NoDevice}" Key="" />
 	</OrderFollow>
 	<OpenOrders>
-		<Primary Device="{NoDevice}" Key="" />
+		<Primary Device="SaitekX52Pro" Key="Joy_7" />
 		<Secondary Device="{NoDevice}" Key="" />
 	</OpenOrders>
 	<PhotoCameraToggle>
-		<Primary Device="Keyboard" Key="Key_Space">
+		<Primary Device="Mouse" Key="Mouse_3">
 			<Modifier Device="Keyboard" Key="Key_LeftControl" />
-			<Modifier Device="Keyboard" Key="Key_LeftAlt" />
 		</Primary>
 		<Secondary Device="{NoDevice}" Key="" />
 	</PhotoCameraToggle>
 	<PhotoCameraToggle_Buggy>
-		<Primary Device="Keyboard" Key="Key_Space">
-			<Modifier Device="Keyboard" Key="Key_LeftControl" />
+		<Primary Device="Mouse" Key="Mouse_3">
 			<Modifier Device="Keyboard" Key="Key_LeftAlt" />
 		</Primary>
 		<Secondary Device="Mouse" Key="Mouse_3" />
 	</PhotoCameraToggle_Buggy>
 	<PhotoCameraToggle_Humanoid>
-		<Primary Device="Keyboard" Key="Key_Space">
+		<Primary Device="Mouse" Key="Mouse_3">
 			<Modifier Device="Keyboard" Key="Key_LeftControl" />
-			<Modifier Device="Keyboard" Key="Key_LeftAlt" />
 		</Primary>
 		<Secondary Device="Mouse" Key="Mouse_3" />
 	</PhotoCameraToggle_Humanoid>
