@@ -561,7 +561,7 @@
 		<Secondary Device="{NoDevice}" Key="" />
 		<ToggleOn Value="0" />
 	</MicrophoneMute>
-	<MuteButtonMode Value="mute_toggle" />
+	<MuteButtonMode Value="mute_pushToTalk" />
 	<CqcMuteButtonMode Value="mute_pushToTalk" />
 	<UseShieldCell>
 		<Primary Device="SaitekX52Pro" Key="Joy_8" />
@@ -571,14 +571,14 @@
 		</Secondary>
 	</UseShieldCell>
 	<FireChaffLauncher>
-		<Primary Device="{NoDevice}" Key="" />
+		<Primary Device="SaitekX52Pro" Key="Joy_7" />
 		<Secondary Device="Keyboard" Key="Key_Q">
 			<Modifier Device="Keyboard" Key="Key_LeftAlt" />
 			<Modifier Device="Keyboard" Key="Key_RightAlt" />
 		</Secondary>
 	</FireChaffLauncher>
 	<TriggerFieldNeutraliser>
-		<Primary Device="SaitekX52Pro" Key="Joy_7" />
+		<Primary Device="{NoDevice}" Key="" />
 		<Secondary Device="Keyboard" Key="Key_Apostrophe">
 			<Modifier Device="Keyboard" Key="Key_LeftAlt" />
 			<Modifier Device="Keyboard" Key="Key_RightControl" />
@@ -1781,7 +1781,7 @@
 	<HumanoidItemWheelButton>
 		<Primary Device="Keyboard" Key="Key_Z" />
 		<Secondary Device="{NoDevice}" Key="" />
-		<ToggleOn Value="1" />
+		<ToggleOn Value="0" />
 	</HumanoidItemWheelButton>
 	<HumanoidEmoteWheelButton>
 		<Primary Device="Keyboard" Key="Key_V" />
@@ -1981,17 +1981,13 @@
 		<Secondary Device="{NoDevice}" Key="" />
 	</HumanoidPing>
 	<GalaxyMapOpen_Humanoid>
-		<Primary Device="SaitekX52Pro" Key="Joy_POV1Left">
-			<Modifier Device="SaitekX52Pro" Key="Joy_31" />
-		</Primary>
+		<Primary Device="{NoDevice}" Key="" />
 		<Secondary Device="Keyboard" Key="Key_G">
 			<Modifier Device="Keyboard" Key="Key_LeftControl" />
 		</Secondary>
 	</GalaxyMapOpen_Humanoid>
 	<SystemMapOpen_Humanoid>
-		<Primary Device="SaitekX52Pro" Key="Joy_POV1Right">
-			<Modifier Device="SaitekX52Pro" Key="Joy_31" />
-		</Primary>
+		<Primary Device="{NoDevice}" Key="" />
 		<Secondary Device="Keyboard" Key="Key_S">
 			<Modifier Device="Keyboard" Key="Key_LeftControl" />
 		</Secondary>
@@ -2045,10 +2041,7 @@
 		<Secondary Device="Keyboard" Key="Key_Tab" />
 	</StoreToggle>
 	<HumanoidEmoteSlot1>
-		<Primary Device="SaitekX52Pro" Key="Joy_POV1Left">
-			<Modifier Device="SaitekX52Pro" Key="Joy_6" />
-			<Modifier Device="SaitekX52Pro" Key="Joy_POV1Down" />
-		</Primary>
+		<Primary Device="Mouse" Key="Mouse_3" />
 		<Secondary Device="Keyboard" Key="Key_B">
 			<Modifier Device="Keyboard" Key="Key_RightAlt" />
 			<Modifier Device="Keyboard" Key="Key_Apps" />
